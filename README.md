@@ -1,90 +1,30 @@
-# FWAD-EX-07: Drawing Shapes with HTML5 Canvas
+EX-07 JavaScript Drawing Application
 
-This project draws a circular smiley face, rectangle, circle, triangle, and square using the HTML5 Canvas API.
+AIM:
 
-## Output
+To design a web application to draw different Shapes using HTML5 Canvas and JavaScript.
 
-![Canvas shapes output](output.png)
+DESIGN STEPS:
 
-## Run
+Step 1:
+Create an HTML5 web page with a Canvas element for drawing the shapes.
 
-Open `index.html` in a web browser.
+Step 2:
+Set the width and height of the Canvas and define its drawing area.
 
-## Source code
+Step 3:
+Use JavaScript to obtain the Canvas context and draw the circular face using the arc() method.
 
-### `index.html`
+Step 4:
+Use different colors and drawing methods to create the shapes.
 
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HTML5 Canvas Shapes</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <div class="container">
-        <h1>Drawing Shapes using HTML5 Canvas</h1>
-        <p>Circular smiley face using arc() and geometric shapes in JavaScript</p>
+Step 5:
+Use CSS to create an attractive webpage and properly align the Canvas.
 
-        <canvas id="myCanvas" width="700" height="420">
-            Your browser does not support the HTML5 canvas tag.
-        </canvas>
-    </div>
+Step 6:
+Validate the HTML and CSS code and execute the web application in Localhost.
 
-    <script src="script.js"></script>
-</body>
-</html>
-```
-
-### `style.css`
-
-```css
-body {
-    margin: 0;
-    padding: 30px;
-    font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
-    color: #333333;
-    text-align: center;
-}
-
-.container {
-    max-width: 760px;
-    margin: 0 auto;
-    background-color: #ffffff;
-    padding: 24px;
-    border: 1px solid #dddddd;
-    border-radius: 10px;
-}
-
-h1 {
-    margin-top: 0;
-    margin-bottom: 8px;
-    font-size: 24px;
-    color: #2c3e50;
-}
-
-p {
-    margin-top: 0;
-    margin-bottom: 20px;
-    font-size: 15px;
-    color: #555555;
-}
-
-#myCanvas {
-    display: block;
-    margin: 0 auto;
-    max-width: 100%;
-    height: auto;
-    background-color: #fafafa;
-    border: 2px solid #2c3e50;
-    border-radius: 6px;
-}
-```
-
-### `script.js`
+PROGRAM
 
 ```javascript
 const canvas = document.getElementById("myCanvas");
@@ -161,3 +101,10 @@ ctx.fillText("Circle", 585, 175);
 ctx.fillText("Triangle", 405, 352);
 ctx.fillText("Square", 585, 352);
 ```
+
+OUTPUT
+
+![Output](output.png)
+
+RESULT
+Thus the program for creating different shapes using HTML5 Canvas graphics is successfully executed.
